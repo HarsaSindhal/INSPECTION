@@ -1,0 +1,7 @@
+@EndUserText.label: 'ZPP_INSPECTION_SCREEN'
+define service ZPP_INSPECTION_SCREEN {
+  expose ZPP_INSPECTION_SCREEN_DATA as Inspection_Screen_Data;
+  expose I_StorageLocation          as StorageLocation;
+  expose ZLOT_NO_F4                 as Lot_no_f4;
+  expose ZLOT_NO_PRINT_F4           as ZLOT_NO_PRINT_F4;
+}

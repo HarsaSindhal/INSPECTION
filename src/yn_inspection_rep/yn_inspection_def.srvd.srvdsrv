@@ -1,0 +1,4 @@
+@EndUserText.label: 'YN_INSPECTION_DEF'
+define service YN_INSPECTION_DEF {
+  expose Z_4PINSPECTIONREPORT;
+}

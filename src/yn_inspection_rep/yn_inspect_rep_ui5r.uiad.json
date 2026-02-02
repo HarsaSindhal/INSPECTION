@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "4-Point Inspection Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "4-Point Inspection Report"
+  },
+  "ui5AppDetails": {
+    "appId": "yninsprep"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_EC80F6AFE9E2B276EE1E720349A26EFCB7657389_TM",
+    "semanticObject": "YN_INSPECTION_5",
+    "action": "ReportDisplay",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_EC80F6AFE9E2B276EE1E720349A26EFCB7657389_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "4-Point Inspection Report",
+        "subtitle": "ZPP"
+      }
+    }
+  ]
+}

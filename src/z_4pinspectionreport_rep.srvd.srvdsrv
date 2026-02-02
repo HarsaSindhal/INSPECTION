@@ -1,0 +1,4 @@
+@EndUserText.label: 'Z_4PINSPECTIONREPORT_rep'
+define service Z_4PINSPECTIONREPORT_rep {
+  expose Z_4PINSPECTIONREPORT;
+}
